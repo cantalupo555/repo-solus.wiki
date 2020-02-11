@@ -10,5 +10,5 @@ sudo eopkg install plexmediaserver
 ```bash
 sudo systemctl start plexmediaserver.service
 ```
-##### 3º
+##### 4º
 [http://localhost:32400/web/index.html](http://localhost:32400/web/index.html)
