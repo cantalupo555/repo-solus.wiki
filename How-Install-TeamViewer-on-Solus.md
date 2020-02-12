@@ -8,5 +8,5 @@ sudo eopkg install teamviewer
 ```
 ##### 3º
 ```bash
-sudo systemctl start teamviewerd.service
+sudo systemctl enable teamviewerd.service;sudo systemctl start teamviewerd.service
 ```
