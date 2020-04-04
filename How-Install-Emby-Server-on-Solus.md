@@ -1,7 +1,3 @@
-
-
-http://localhost:8096/
-
 ##### 1º
 ```bash
 sudo eopkg add-repo Cantalupo https://solus.cantalupo.com.br/eopkg-index.xml.xz
@@ -14,3 +10,5 @@ sudo eopkg install emby-server
 ```bash
 sudo /opt/emby-server/bin/emby-server
 ```
+##### 4º
+http://localhost:8096
