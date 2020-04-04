@@ -1,6 +1,3 @@
-
-sudo windscribe
-
 ##### 1º
 ```bash
 sudo eopkg add-repo Cantalupo https://solus.cantalupo.com.br/eopkg-index.xml.xz
