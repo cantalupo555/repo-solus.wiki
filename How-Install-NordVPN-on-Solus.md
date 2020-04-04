@@ -12,7 +12,7 @@ sudo systemctl enable nordvpnd.service;sudo systemctl start nordvpnd.service
 ```
 ##### 4º
 ```bash
-sudo nordvpn c
+sudo nordvpn connect
 ```
 
 ![](https://i.imgur.com/YJY4xdP.png)
