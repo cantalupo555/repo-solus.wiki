@@ -10,3 +10,11 @@ sudo eopkg install warsaw
 ```bash
 sudo systemctl enable warsaw.service;sudo systemctl start warsaw.service
 ```
+##### 4º
+```bash
+sudo /etc/init.d/warsaw start
+```
+##### 5º
+```bash
+reboot
+```
